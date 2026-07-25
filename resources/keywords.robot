@@ -82,12 +82,24 @@ Validar Login
     Element Should Be Visible    ${LBL_HELLO}
 
 Seleccionar Fecha Salida
+
     Click Element    ${TXT_DEPARTURE}
-    Wait Until Element Is Visible    xpath=//button[contains(@class,'CalendarDay')]
-    Click Element    xpath=(//button[contains(@class,'CalendarDay') and not(@disabled)])[1]
+    Wait Until Element Is Visible    ${DAY_DEPARTURE}    10s
+    Click Element    ${DAY_DEPARTURE}
 
 Seleccionar Fecha Regreso
 
     Click Element    ${TXT_RETURN}
-    Wait Until Element Is Visible    xpath=//*[@id="app"]/div/section[1]/div[3]/div/div[3]/ul/li[1]
-    Click Element    xpath=//*[@id="app"]/div/section[1]/div[3]/div/div[3]/ul/li[1]
+    Wait Until Element IsVisible    ${DAY_RETURN}    10s
+    Click Element    ${DAY_RETURN}
+
+Seleccionar Cantidad Adultos
+    [Arguments]    ${cantidad}
+
+    Click Element    ${TXT_ADULTS}
+
+    Wait Until Element Is Visible    xpath=//li[normalize-space()='${cantidad}']
+
+    Click Element    xpath=//li[normalize-space()='${cantidad}']
+
+    Press Keys    NONE    ESC

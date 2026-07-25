@@ -99,3 +99,31 @@ TC008 Validar rango incorrecto
     Page Should Contain Element    ${TXT_RETURN}
 
 TC009 Cambiar cantidad de adultos
+
+    Seleccionar Cantidad Adultos    2
+
+    ${adultos}=    Get Element Attribute    ${TXT_ADULTS}    value
+
+    Should Contain    ${adultos}    2
+
+TC010 Seleccionar tres adultos
+
+    Seleccionar Cantidad Adultos    3
+
+    ${adultos}=    Get Element Attribute    ${TXT_ADULTS}    value
+
+    Should Be Equal    ${adultos}    3
+
+TC011 Buscar viajes
+
+    Seleccionar Fecha Salida
+
+    Seleccionar Fecha Regreso
+
+    Seleccionar Cantidad Adultos    2
+
+    Click Element    ${BTN_SEARCH}
+
+    Wait Until Element Is Visible    ${LBL_DESTINO}    15s
+
+    Element Should Be Visible    ${LBL_DESTINO}

@@ -1,452 +1,608 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<robot generator="Robot 7.4.2 (Python 3.11.3 on win32)" generated="2026-07-24T20:00:20.953432" rpa="false" schemaversion="5">
+<robot generator="Robot 7.4.2 (Python 3.11.3 on win32)" generated="2026-07-24T21:33:56.642023" rpa="false" schemaversion="5">
 <suite id="s1" name="Tienda" source="C:\Users\lulib\Desktop\Job Academy\Proyectos\Hoja_de_trabajo_automatizacion\tests\tienda.robot">
 <kw name="Abrir Aplicacion" owner="keywords" type="SETUP">
 <kw name="Open Browser" owner="SeleniumLibrary">
-<msg time="2026-07-24T20:00:21.320709" level="INFO">Opening browser 'Chrome' to base url 'https://demo.testim.io/'.</msg>
+<msg time="2026-07-24T21:33:57.502636" level="INFO">Opening browser 'Chrome' to base url 'https://demo.testim.io/'.</msg>
 <arg>${URL}</arg>
 <arg>${BROWSER}</arg>
 <doc>Opens a new browser instance to the optional ``url``.</doc>
-<status status="PASS" start="2026-07-24T20:00:21.320709" elapsed="2.213262"/>
+<status status="PASS" start="2026-07-24T21:33:57.502636" elapsed="4.183904"/>
 </kw>
 <kw name="Maximize Browser Window" owner="SeleniumLibrary">
 <doc>Maximizes current browser window.</doc>
-<status status="PASS" start="2026-07-24T20:00:23.534978" elapsed="0.043362"/>
+<status status="PASS" start="2026-07-24T21:34:01.686540" elapsed="0.101469"/>
 </kw>
 <kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
 <arg>${BTN_LOGIN}</arg>
 <arg>${TIMEOUT}</arg>
 <doc>Waits until the element ``locator`` is visible.</doc>
-<status status="PASS" start="2026-07-24T20:00:23.579226" elapsed="0.030412"/>
+<status status="PASS" start="2026-07-24T21:34:01.792928" elapsed="0.126325"/>
 </kw>
-<status status="PASS" start="2026-07-24T20:00:21.320709" elapsed="2.288929"/>
+<status status="PASS" start="2026-07-24T21:33:57.502636" elapsed="4.416617"/>
 </kw>
 <test id="s1-t1" name="TC001 Validar carga de pagina" line="17">
 <kw name="Element Should Be Visible" owner="SeleniumLibrary">
-<msg time="2026-07-24T20:00:23.625252" level="INFO">Element 'xpath=//button[contains(.,'Log in')]' is displayed.</msg>
+<msg time="2026-07-24T21:34:02.038446" level="INFO">Element 'xpath=//button[contains(.,'Log in')]' is displayed.</msg>
 <arg>${BTN_LOGIN}</arg>
 <doc>Verifies that the element identified by ``locator`` is visible.</doc>
-<status status="PASS" start="2026-07-24T20:00:23.609638" elapsed="0.015614"/>
+<status status="PASS" start="2026-07-24T21:34:01.923322" elapsed="0.115124"/>
 </kw>
 <kw name="Element Should Be Visible" owner="SeleniumLibrary">
-<msg time="2026-07-24T20:00:23.643395" level="INFO">Element 'xpath=(//input[@role='input'])[3]' is displayed.</msg>
+<msg time="2026-07-24T21:34:02.177751" level="INFO">Element 'xpath=(//input[@role='input'])[3]' is displayed.</msg>
 <arg>${TXT_DEPARTURE}</arg>
 <doc>Verifies that the element identified by ``locator`` is visible.</doc>
-<status status="PASS" start="2026-07-24T20:00:23.627676" elapsed="0.015719"/>
+<status status="PASS" start="2026-07-24T21:34:02.038446" elapsed="0.147363"/>
 </kw>
 <kw name="Element Should Be Visible" owner="SeleniumLibrary">
-<msg time="2026-07-24T20:00:23.665631" level="INFO">Element 'xpath=(//input[@role='input'])[4]' is displayed.</msg>
+<msg time="2026-07-24T21:34:02.654990" level="INFO">Element 'xpath=(//input[@role='input'])[4]' is displayed.</msg>
 <arg>${TXT_RETURN}</arg>
 <doc>Verifies that the element identified by ``locator`` is visible.</doc>
-<status status="PASS" start="2026-07-24T20:00:23.643395" elapsed="0.022236"/>
+<status status="PASS" start="2026-07-24T21:34:02.185809" elapsed="0.469181"/>
 </kw>
 <kw name="Element Should Be Visible" owner="SeleniumLibrary">
-<msg time="2026-07-24T20:00:23.688398" level="INFO">Element 'xpath=//input[contains(@value,'Adults')]' is displayed.</msg>
+<msg time="2026-07-24T21:34:02.851769" level="INFO">Element 'xpath=//*[@id="app"]/div/section[1]/div[3]/div/div[3]/div/input' is displayed.</msg>
 <arg>${TXT_ADULTS}</arg>
 <doc>Verifies that the element identified by ``locator`` is visible.</doc>
-<status status="PASS" start="2026-07-24T20:00:23.666636" elapsed="0.021762"/>
+<status status="PASS" start="2026-07-24T21:34:02.663159" elapsed="0.188610"/>
 </kw>
 <kw name="Element Should Be Visible" owner="SeleniumLibrary">
-<msg time="2026-07-24T20:00:23.718852" level="INFO">Element 'xpath=//input[contains(@value,'Children')]' is displayed.</msg>
+<msg time="2026-07-24T21:34:02.925635" level="INFO">Element 'xpath=//input[contains(@value,'Children')]' is displayed.</msg>
 <arg>${TXT_CHILDREN}</arg>
 <doc>Verifies that the element identified by ``locator`` is visible.</doc>
-<status status="PASS" start="2026-07-24T20:00:23.698993" elapsed="0.020534"/>
+<status status="PASS" start="2026-07-24T21:34:02.851769" elapsed="0.073866"/>
 </kw>
 <kw name="Element Should Be Visible" owner="SeleniumLibrary">
-<msg time="2026-07-24T20:00:23.759935" level="INFO">Element 'xpath=//button[contains(.,'Select Destination')]' is displayed.</msg>
+<msg time="2026-07-24T21:34:03.009145" level="INFO">Element 'xpath=//*[@id="app"]/div/section[1]/div[4]/button' is displayed.</msg>
 <arg>${BTN_SEARCH}</arg>
 <doc>Verifies that the element identified by ``locator`` is visible.</doc>
-<status status="PASS" start="2026-07-24T20:00:23.719527" elapsed="0.040408"/>
+<status status="PASS" start="2026-07-24T21:34:02.925635" elapsed="0.087876"/>
 </kw>
 <kw name="Capture Page Screenshot" owner="SeleniumLibrary" type="TEARDOWN">
-<msg time="2026-07-24T20:00:24.313808" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-66.png"&gt;&lt;img src="selenium-screenshot-66.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-07-24T21:34:05.536212" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-137.png"&gt;&lt;img src="selenium-screenshot-137.png" width="800px"&gt;&lt;/a&gt;</msg>
 <doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
-<status status="PASS" start="2026-07-24T20:00:23.760931" elapsed="0.552877"/>
+<status status="PASS" start="2026-07-24T21:34:03.013511" elapsed="2.522701"/>
 </kw>
-<status status="PASS" start="2026-07-24T20:00:23.609638" elapsed="0.704170"/>
+<status status="PASS" start="2026-07-24T21:34:01.919253" elapsed="3.616959"/>
 </test>
 <test id="s1-t2" name="TC002 Validar formulario" line="32">
 <kw name="Element Should Be Visible" owner="SeleniumLibrary">
-<msg time="2026-07-24T20:00:24.343667" level="INFO">Element 'xpath=(//input[@role='input'])[3]' is displayed.</msg>
+<msg time="2026-07-24T21:34:05.730058" level="INFO">Element 'xpath=(//input[@role='input'])[3]' is displayed.</msg>
 <arg>${TXT_DEPARTURE}</arg>
 <doc>Verifies that the element identified by ``locator`` is visible.</doc>
-<status status="PASS" start="2026-07-24T20:00:24.313808" elapsed="0.029859"/>
+<status status="PASS" start="2026-07-24T21:34:05.639270" elapsed="0.090788"/>
 </kw>
 <kw name="Element Should Be Visible" owner="SeleniumLibrary">
-<msg time="2026-07-24T20:00:24.368073" level="INFO">Element 'xpath=(//input[@role='input'])[4]' is displayed.</msg>
+<msg time="2026-07-24T21:34:05.828725" level="INFO">Element 'xpath=(//input[@role='input'])[4]' is displayed.</msg>
 <arg>${TXT_RETURN}</arg>
 <doc>Verifies that the element identified by ``locator`` is visible.</doc>
-<status status="PASS" start="2026-07-24T20:00:24.346204" elapsed="0.022699"/>
+<status status="PASS" start="2026-07-24T21:34:05.730058" elapsed="0.098667"/>
 </kw>
 <kw name="Element Should Be Visible" owner="SeleniumLibrary">
-<msg time="2026-07-24T20:00:24.388862" level="INFO">Element 'xpath=//input[contains(@value,'Adults')]' is displayed.</msg>
+<msg time="2026-07-24T21:34:05.905695" level="INFO">Element 'xpath=//*[@id="app"]/div/section[1]/div[3]/div/div[3]/div/input' is displayed.</msg>
 <arg>${TXT_ADULTS}</arg>
 <doc>Verifies that the element identified by ``locator`` is visible.</doc>
-<status status="PASS" start="2026-07-24T20:00:24.370078" elapsed="0.018784"/>
+<status status="PASS" start="2026-07-24T21:34:05.831962" elapsed="0.073733"/>
 </kw>
 <kw name="Element Should Be Visible" owner="SeleniumLibrary">
-<msg time="2026-07-24T20:00:24.420647" level="INFO">Element 'xpath=//input[contains(@value,'Children')]' is displayed.</msg>
+<msg time="2026-07-24T21:34:05.996462" level="INFO">Element 'xpath=//input[contains(@value,'Children')]' is displayed.</msg>
 <arg>${TXT_CHILDREN}</arg>
 <doc>Verifies that the element identified by ``locator`` is visible.</doc>
-<status status="PASS" start="2026-07-24T20:00:24.394692" elapsed="0.025955"/>
+<status status="PASS" start="2026-07-24T21:34:05.918017" elapsed="0.078445"/>
 </kw>
 <kw name="Element Should Be Visible" owner="SeleniumLibrary">
-<msg time="2026-07-24T20:00:24.455974" level="INFO">Element 'xpath=//button[contains(.,'Select Destination')]' is displayed.</msg>
+<msg time="2026-07-24T21:34:06.075411" level="INFO">Element 'xpath=//*[@id="app"]/div/section[1]/div[4]/button' is displayed.</msg>
 <arg>${BTN_SEARCH}</arg>
 <doc>Verifies that the element identified by ``locator`` is visible.</doc>
-<status status="PASS" start="2026-07-24T20:00:24.423599" elapsed="0.032375"/>
+<status status="PASS" start="2026-07-24T21:34:05.996462" elapsed="0.078949"/>
 </kw>
 <kw name="Capture Page Screenshot" owner="SeleniumLibrary" type="TEARDOWN">
-<msg time="2026-07-24T20:00:25.092992" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-67.png"&gt;&lt;img src="selenium-screenshot-67.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-07-24T21:34:08.532599" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-138.png"&gt;&lt;img src="selenium-screenshot-138.png" width="800px"&gt;&lt;/a&gt;</msg>
 <doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
-<status status="PASS" start="2026-07-24T20:00:24.456973" elapsed="0.636019"/>
+<status status="PASS" start="2026-07-24T21:34:06.075411" elapsed="2.457188"/>
 </kw>
-<status status="PASS" start="2026-07-24T20:00:24.313808" elapsed="0.784110"/>
+<status status="PASS" start="2026-07-24T21:34:05.592029" elapsed="2.940570"/>
 </test>
 <test id="s1-t3" name="TC003 Login correcto" line="45">
 <kw name="Click Element" owner="SeleniumLibrary">
-<msg time="2026-07-24T20:00:25.100366" level="INFO">Clicking element 'xpath=//button[contains(.,'Log in')]'.</msg>
+<msg time="2026-07-24T21:34:08.540630" level="INFO">Clicking element 'xpath=//button[contains(.,'Log in')]'.</msg>
 <arg>${BTN_LOGIN}</arg>
 <doc>Click the element identified by ``locator``.</doc>
-<status status="PASS" start="2026-07-24T20:00:25.100366" elapsed="0.190285"/>
+<status status="PASS" start="2026-07-24T21:34:08.540630" elapsed="0.275209"/>
 </kw>
 <kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
 <arg>${TXT_USERNAME}</arg>
 <doc>Waits until the element ``locator`` is visible.</doc>
-<status status="PASS" start="2026-07-24T20:00:25.292651" elapsed="0.032879"/>
+<status status="PASS" start="2026-07-24T21:34:08.815839" elapsed="0.089113"/>
 </kw>
 <kw name="Click Element" owner="SeleniumLibrary">
-<msg time="2026-07-24T20:00:25.326550" level="INFO">Clicking element 'xpath=//form[@id='login']//input[@tabindex='1']'.</msg>
+<msg time="2026-07-24T21:34:08.904952" level="INFO">Clicking element 'xpath=//form[@id='login']//input[@tabindex='1']'.</msg>
 <arg>${TXT_USERNAME}</arg>
 <doc>Click the element identified by ``locator``.</doc>
-<status status="PASS" start="2026-07-24T20:00:25.326550" elapsed="0.118702"/>
+<status status="PASS" start="2026-07-24T21:34:08.904952" elapsed="0.272369"/>
 </kw>
 <kw name="Input Text" owner="SeleniumLibrary">
-<msg time="2026-07-24T20:00:25.452048" level="INFO">Typing text 'estudiante' into text field 'xpath=//form[@id='login']//input[@tabindex='1']'.</msg>
+<msg time="2026-07-24T21:34:09.177321" level="INFO">Typing text 'estudiante' into text field 'xpath=//form[@id='login']//input[@tabindex='1']'.</msg>
 <arg>${TXT_USERNAME}</arg>
 <arg>estudiante</arg>
 <doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-07-24T20:00:25.445252" elapsed="0.122407"/>
+<status status="PASS" start="2026-07-24T21:34:09.177321" elapsed="0.320455"/>
 </kw>
 <kw name="Click Element" owner="SeleniumLibrary">
-<msg time="2026-07-24T20:00:25.569662" level="INFO">Clicking element 'xpath=//form[@id='login']//input[@tabindex='2']'.</msg>
+<msg time="2026-07-24T21:34:09.499968" level="INFO">Clicking element 'xpath=//form[@id='login']//input[@tabindex='2']'.</msg>
 <arg>${TXT_PASSWORD}</arg>
 <doc>Click the element identified by ``locator``.</doc>
-<status status="PASS" start="2026-07-24T20:00:25.568662" elapsed="0.083829"/>
+<status status="PASS" start="2026-07-24T21:34:09.499968" elapsed="0.302604"/>
 </kw>
 <kw name="Input Password" owner="SeleniumLibrary">
-<msg time="2026-07-24T20:00:25.653519" level="INFO">Typing password into text field 'xpath=//form[@id='login']//input[@tabindex='2']'.</msg>
-<msg time="2026-07-24T20:00:25.853634" level="INFO">Temporally setting log level to: NONE</msg>
+<msg time="2026-07-24T21:34:09.810611" level="INFO">Typing password into text field 'xpath=//form[@id='login']//input[@tabindex='2']'.</msg>
+<msg time="2026-07-24T21:34:10.000250" level="INFO">Temporally setting log level to: NONE</msg>
 <arg>${TXT_PASSWORD}</arg>
 <arg>automatizacion123</arg>
 <doc>Types the given password into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-07-24T20:00:25.652491" elapsed="0.229500"/>
+<status status="PASS" start="2026-07-24T21:34:09.802572" elapsed="0.508614"/>
 </kw>
 <kw name="Capture Page Screenshot" owner="SeleniumLibrary">
-<msg time="2026-07-24T20:00:26.406357" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-68.png"&gt;&lt;img src="selenium-screenshot-68.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-07-24T21:34:12.115504" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-139.png"&gt;&lt;img src="selenium-screenshot-139.png" width="800px"&gt;&lt;/a&gt;</msg>
 <doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
-<status status="PASS" start="2026-07-24T20:00:25.883535" elapsed="0.522822"/>
+<status status="PASS" start="2026-07-24T21:34:10.311186" elapsed="1.804318"/>
 </kw>
 <kw name="Click Element" owner="SeleniumLibrary">
-<msg time="2026-07-24T20:00:26.412277" level="INFO">Clicking element 'xpath=//button[@form='login']'.</msg>
+<msg time="2026-07-24T21:34:12.115504" level="INFO">Clicking element 'xpath=//button[@form='login']'.</msg>
 <arg>${BTN_SIGNIN}</arg>
 <doc>Click the element identified by ``locator``.</doc>
-<status status="PASS" start="2026-07-24T20:00:26.412277" elapsed="0.290038"/>
+<status status="PASS" start="2026-07-24T21:34:12.115504" elapsed="0.290585"/>
 </kw>
 <kw name="Sleep" owner="BuiltIn">
-<msg time="2026-07-24T20:00:29.708715" level="INFO">Slept 3 seconds.</msg>
+<msg time="2026-07-24T21:34:15.406840" level="INFO">Slept 3 seconds.</msg>
 <arg>3s</arg>
 <doc>Pauses the test executed for the given time.</doc>
-<status status="PASS" start="2026-07-24T20:00:26.706899" elapsed="3.001816"/>
+<status status="PASS" start="2026-07-24T21:34:12.406089" elapsed="3.000751"/>
 </kw>
 <kw name="Capture Page Screenshot" owner="SeleniumLibrary">
-<msg time="2026-07-24T20:00:30.285927" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-69.png"&gt;&lt;img src="selenium-screenshot-69.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-07-24T21:34:19.063744" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-140.png"&gt;&lt;img src="selenium-screenshot-140.png" width="800px"&gt;&lt;/a&gt;</msg>
 <doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
-<status status="PASS" start="2026-07-24T20:00:29.711719" elapsed="0.574208"/>
+<status status="PASS" start="2026-07-24T21:34:15.473368" elapsed="3.590376"/>
 </kw>
 <kw name="Capture Page Screenshot" owner="SeleniumLibrary" type="TEARDOWN">
-<msg time="2026-07-24T20:00:30.955345" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-70.png"&gt;&lt;img src="selenium-screenshot-70.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-07-24T21:34:22.523943" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-141.png"&gt;&lt;img src="selenium-screenshot-141.png" width="800px"&gt;&lt;/a&gt;</msg>
 <doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
-<status status="PASS" start="2026-07-24T20:00:30.285927" elapsed="0.670384"/>
+<status status="PASS" start="2026-07-24T21:34:19.113375" elapsed="3.410568"/>
 </kw>
-<status status="PASS" start="2026-07-24T20:00:25.099908" elapsed="5.861450"/>
+<status status="PASS" start="2026-07-24T21:34:08.540630" elapsed="13.997157"/>
 </test>
 <test id="s1-t4" name="TC004 Validar saludo" line="65">
 <kw name="Element Should Be Visible" owner="SeleniumLibrary">
-<msg time="2026-07-24T20:00:31.003385" level="INFO">Element 'xpath=//span[contains(.,'Hello')]' is displayed.</msg>
+<msg time="2026-07-24T21:34:23.590311" level="INFO">Element 'xpath=//span[contains(.,'Hello')]' is displayed.</msg>
 <arg>${LBL_HELLO}</arg>
 <doc>Verifies that the element identified by ``locator`` is visible.</doc>
-<status status="PASS" start="2026-07-24T20:00:30.969694" elapsed="0.033691"/>
+<status status="PASS" start="2026-07-24T21:34:22.790644" elapsed="0.799667"/>
 </kw>
 <kw name="Capture Page Screenshot" owner="SeleniumLibrary" type="TEARDOWN">
-<msg time="2026-07-24T20:00:31.783372" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-71.png"&gt;&lt;img src="selenium-screenshot-71.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-07-24T21:34:25.516793" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-142.png"&gt;&lt;img src="selenium-screenshot-142.png" width="800px"&gt;&lt;/a&gt;</msg>
 <doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
-<status status="PASS" start="2026-07-24T20:00:31.013313" elapsed="0.770059"/>
+<status status="PASS" start="2026-07-24T21:34:23.614509" elapsed="1.902284"/>
 </kw>
-<status status="PASS" start="2026-07-24T20:00:30.966550" elapsed="0.816822"/>
+<status status="PASS" start="2026-07-24T21:34:22.694994" elapsed="2.842763"/>
 </test>
 <test id="s1-t5" name="TC005 Validar usuario autenticado" line="70">
 <kw name="Element Should Be Visible" owner="SeleniumLibrary">
-<msg time="2026-07-24T20:00:31.859391" level="INFO">Element 'xpath=//span[contains(.,'Hello')]' is displayed.</msg>
+<msg time="2026-07-24T21:34:26.140841" level="INFO">Element 'xpath=//span[contains(.,'Hello')]' is displayed.</msg>
 <arg>${LBL_HELLO}</arg>
 <doc>Verifies that the element identified by ``locator`` is visible.</doc>
-<status status="PASS" start="2026-07-24T20:00:31.783372" elapsed="0.076019"/>
+<status status="PASS" start="2026-07-24T21:34:25.783470" elapsed="0.357371"/>
 </kw>
 <kw name="Capture Page Screenshot" owner="SeleniumLibrary" type="TEARDOWN">
-<msg time="2026-07-24T20:00:32.593695" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-72.png"&gt;&lt;img src="selenium-screenshot-72.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-07-24T21:34:27.964503" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-143.png"&gt;&lt;img src="selenium-screenshot-143.png" width="800px"&gt;&lt;/a&gt;</msg>
 <doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
-<status status="PASS" start="2026-07-24T20:00:31.860392" elapsed="0.733303"/>
+<status status="PASS" start="2026-07-24T21:34:26.155438" elapsed="1.809065"/>
 </kw>
-<status status="PASS" start="2026-07-24T20:00:31.783372" elapsed="0.810323"/>
+<status status="PASS" start="2026-07-24T21:34:25.732025" elapsed="2.232478"/>
 </test>
 <test id="s1-t6" name="TC006 Seleccionar fecha de salida" line="74">
 <kw name="Seleccionar Fecha Salida" owner="keywords">
 <kw name="Click Element" owner="SeleniumLibrary">
-<msg time="2026-07-24T20:00:32.593695" level="INFO">Clicking element 'xpath=(//input[@role='input'])[3]'.</msg>
+<msg time="2026-07-24T21:34:28.044445" level="INFO">Clicking element 'xpath=(//input[@role='input'])[3]'.</msg>
 <arg>${TXT_DEPARTURE}</arg>
 <doc>Click the element identified by ``locator``.</doc>
-<status status="PASS" start="2026-07-24T20:00:32.593695" elapsed="0.138008"/>
+<status status="PASS" start="2026-07-24T21:34:28.023499" elapsed="0.256274"/>
 </kw>
 <kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
-<msg time="2026-07-24T20:00:38.283499" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-73.png"&gt;&lt;img src="selenium-screenshot-73.png" width="800px"&gt;&lt;/a&gt;</msg>
-<msg time="2026-07-24T20:00:38.283499" level="FAIL">Element 'xpath=//button[contains(@class,'CalendarDay')]' not visible after 5 seconds.</msg>
-<arg>xpath=//button[contains(@class,'CalendarDay')]</arg>
+<msg time="2026-07-24T21:34:39.618005" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-144.png"&gt;&lt;img src="selenium-screenshot-144.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-07-24T21:34:39.620018" level="FAIL">Element 'xpath=//span[normalize-space()='25']' not visible after 10 seconds.</msg>
+<arg>${DAY_DEPARTURE}</arg>
+<arg>10s</arg>
 <doc>Waits until the element ``locator`` is visible.</doc>
-<status status="FAIL" start="2026-07-24T20:00:32.732703" elapsed="5.557768">Element 'xpath=//button[contains(@class,'CalendarDay')]' not visible after 5 seconds.</status>
+<status status="FAIL" start="2026-07-24T21:34:28.279773" elapsed="11.349898">Element 'xpath=//span[normalize-space()='25']' not visible after 10 seconds.</status>
 </kw>
 <kw name="Click Element" owner="SeleniumLibrary">
-<arg>xpath=(//button[contains(@class,'CalendarDay') and not(@disabled)])[1]</arg>
+<arg>${DAY_DEPARTURE}</arg>
 <doc>Click the element identified by ``locator``.</doc>
-<status status="NOT RUN" start="2026-07-24T20:00:38.291506" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-07-24T21:34:39.633192" elapsed="0.000000"/>
 </kw>
-<status status="FAIL" start="2026-07-24T20:00:32.593695" elapsed="5.697811">Element 'xpath=//button[contains(@class,'CalendarDay')]' not visible after 5 seconds.</status>
+<status status="FAIL" start="2026-07-24T21:34:28.023499" elapsed="11.609693">Element 'xpath=//span[normalize-space()='25']' not visible after 10 seconds.</status>
 </kw>
 <kw name="Get Value" owner="SeleniumLibrary">
 <var>${fecha}</var>
 <arg>${TXT_DEPARTURE}</arg>
 <doc>Returns the value attribute of the element identified by ``locator``.</doc>
-<status status="NOT RUN" start="2026-07-24T20:00:38.292496" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-07-24T21:34:39.633192" elapsed="0.000000"/>
 </kw>
 <kw name="Should Not Be Empty" owner="BuiltIn">
 <arg>${fecha}</arg>
 <doc>Verifies that the given item is not empty.</doc>
-<status status="NOT RUN" start="2026-07-24T20:00:38.292496" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-07-24T21:34:39.633192" elapsed="0.000000"/>
 </kw>
 <kw name="Capture Page Screenshot" owner="SeleniumLibrary" type="TEARDOWN">
-<msg time="2026-07-24T20:00:38.823226" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-74.png"&gt;&lt;img src="selenium-screenshot-74.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-07-24T21:34:41.015480" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-145.png"&gt;&lt;img src="selenium-screenshot-145.png" width="800px"&gt;&lt;/a&gt;</msg>
 <doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
-<status status="PASS" start="2026-07-24T20:00:38.292496" elapsed="0.530730"/>
+<status status="PASS" start="2026-07-24T21:34:39.653905" elapsed="1.362787"/>
 </kw>
-<status status="FAIL" start="2026-07-24T20:00:32.593695" elapsed="6.229531">Element 'xpath=//button[contains(@class,'CalendarDay')]' not visible after 5 seconds.</status>
+<status status="FAIL" start="2026-07-24T21:34:27.982579" elapsed="13.039928">Element 'xpath=//span[normalize-space()='25']' not visible after 10 seconds.</status>
 </test>
 <test id="s1-t7" name="TC007 Seleccionar fecha de regreso" line="82">
 <kw name="Seleccionar Fecha Salida" owner="keywords">
 <kw name="Click Element" owner="SeleniumLibrary">
-<msg time="2026-07-24T20:00:38.913557" level="INFO">Clicking element 'xpath=(//input[@role='input'])[3]'.</msg>
-<msg time="2026-07-24T20:00:40.613574" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-75.png"&gt;&lt;img src="selenium-screenshot-75.png" width="800px"&gt;&lt;/a&gt;</msg>
-<msg time="2026-07-24T20:00:40.613574" level="FAIL">ElementClickInterceptedException: Message: element click intercepted: Element &lt;input class="theme__inputElement___27dyY WhiteDropDown__inputInputElement___2wTPU theme__filled___1UI7Z" tabindex="-1" readonly="" role="input" value="Adults (18+)"&gt; is not clickable at point (734, 229). Other element would receive the click: &lt;li class=""&gt;...&lt;/li&gt;
+<msg time="2026-07-24T21:34:41.204582" level="INFO">Clicking element 'xpath=(//input[@role='input'])[3]'.</msg>
+<msg time="2026-07-24T21:34:44.198130" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-146.png"&gt;&lt;img src="selenium-screenshot-146.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-07-24T21:34:44.198130" level="FAIL">ElementClickInterceptedException: Message: element click intercepted: Element &lt;input class="theme__inputElement___27dyY WhiteDropDown__inputInputElement___2wTPU theme__filled___1UI7Z" tabindex="-1" readonly="" role="input" value="Adults (18+)"&gt; is not clickable at point (734, 229). Other element would receive the click: &lt;li class=""&gt;...&lt;/li&gt;
   (Session info: chrome=150.0.7871.182); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementclickinterceptedexception
 Stacktrace:
-	chromedriver!GetHandleVerifier [0x7ff702d20d25+155a5]
-	chromedriver!GetHandleVerifier [0x7ff702d20d80+15600]
-	chromedriver!(No symbol) [0x7ff70287594d]
-	chromedriver!(No symbol) [0x7ff7028d8575]
-	chromedriver!(No symbol) [0x7ff7028d6193]
-	chromedriver!(No symbol) [0x7ff7028d34e7]
-	chromedriver!(No symbol) [0x7ff7028d23a0]
-	chromedriver!(No symbol) [0x7ff7028c4d98]
-	chromedriver!(No symbol) [0x7ff7028f91ca]
-	chromedriver!(No symbol) [0x7ff7028c4616]
-	chromedriver!(No symbol) [0x7ff70291e01b]
-	chromedriver!(No symbol) [0x7ff7028c2e6c]
-	chromedriver!(No symbol) [0x7ff7028c3d93]
-	chromedriver!GetHandleVerifier [0x7ff703306431+5facb1]
-	chromedriver!GetHandleVerifier [0x7ff703300a9b+5f531b]
-	chromedriver!GetHandleVerifier [0x7ff703325865+61a0e5]
-	chromedriver!GetHandleVerifier [0x7ff702d3dace+3234e]
-	chromedriver!GetHandleVerifier [0x7ff702d4661c+3ae9c]
-	chromedriver!GetHandleVerifier [0x7ff702d2ab74+1f3f4]
-	chromedriver!GetHandleVerifier [0x7ff702d2ad04+1f584]
-	chromedriver!GetHandleVerifier [0x7ff702d0d9d7+2257]
+	chromedriver!GetHandleVerifier [0x7ff64e750d25+155a5]
+	chromedriver!GetHandleVerifier [0x7ff64e750d80+15600]
+	chromedriver!(No symbol) [0x7ff64e2a594d]
+	chromedriver!(No symbol) [0x7ff64e308575]
+	chromedriver!(No symbol) [0x7ff64e306193]
+	chromedriver!(No symbol) [0x7ff64e3034e7]
+	chromedriver!(No symbol) [0x7ff64e3023a0]
+	chromedriver!(No symbol) [0x7ff64e2f4d98]
+	chromedriver!(No symbol) [0x7ff64e3291ca]
+	chromedriver!(No symbol) [0x7ff64e2f4616]
+	chromedriver!(No symbol) [0x7ff64e34e01b]
+	chromedriver!(No symbol) [0x7ff64e2f2e6c]
+	chromedriver!(No symbol) [0x7ff64e2f3d93]
+	chromedriver!GetHandleVerifier [0x7ff64ed36431+5facb1]
+	chromedriver!GetHandleVerifier [0x7ff64ed30a9b+5f531b]
+	chromedriver!GetHandleVerifier [0x7ff64ed55865+61a0e5]
+	chromedriver!GetHandleVerifier [0x7ff64e76dace+3234e]
+	chromedriver!GetHandleVerifier [0x7ff64e77661c+3ae9c]
+	chromedriver!GetHandleVerifier [0x7ff64e75ab74+1f3f4]
+	chromedriver!GetHandleVerifier [0x7ff64e75ad04+1f584]
+	chromedriver!GetHandleVerifier [0x7ff64e73d9d7+2257]
 	KERNEL32!BaseThreadInitThunk [0x7ffe997ce957+17]
 	ntdll!RtlUserThreadStart [0x7ffe9b5ead6c+2c]
 </msg>
 <arg>${TXT_DEPARTURE}</arg>
 <doc>Click the element identified by ``locator``.</doc>
-<status status="FAIL" start="2026-07-24T20:00:38.913557" elapsed="1.709960">ElementClickInterceptedException: Message: element click intercepted: Element &lt;input class="theme__inputElement___27dyY WhiteDropDown__inputInputElement___2wTPU theme__filled___1UI7Z" tabindex="-1" readonly="" role="input" value="Adults (18+)"&gt; is not clickable at point (734, 229). Other element would receive the click: &lt;li class=""&gt;...&lt;/li&gt;
+<status status="FAIL" start="2026-07-24T21:34:41.184020" elapsed="3.041529">ElementClickInterceptedException: Message: element click intercepted: Element &lt;input class="theme__inputElement___27dyY WhiteDropDown__inputInputElement___2wTPU theme__filled___1UI7Z" tabindex="-1" readonly="" role="input" value="Adults (18+)"&gt; is not clickable at point (734, 229). Other element would receive the click: &lt;li class=""&gt;...&lt;/li&gt;
   (Session info: chrome=150.0.7871.182); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementclickinterceptedexception
 Stacktrace:
-	chromedriver!GetHandleVerifier [0x7ff702d20d25+155a5]
-	chromedriver!GetHandleVerifier [0x7ff702d20d80+15600]
-	chromedriver!(No symbol) [0x7ff70287594d]
-	chromedriver!(No symbol) [0x7ff7028d8575]
-	chromedriver!(No symbol) [0x7ff7028d6193]
-	chromedriver!(No symbol) [0x7ff7028d34e7]
-	chromedriver!(No symbol) [0x7ff7028d23a0]
-	chromedriver!(No symbol) [0x7ff7028c4d98]
-	chromedriver!(No symbol) [0x7ff7028f91ca]
-	chromedriver!(No symbol) [0x7ff7028c4616]
-	chromedriver!(No symbol) [0x7ff70291e01b]
-	chromedriver!(No symbol) [0x7ff7028c2e6c]
-	chromedriver!(No symbol) [0x7ff7028c3d93]
-	chromedriver!GetHandleVerifier [0x7ff703306431+5facb1]
-	chromedriver!GetHandleVerifier [0x7ff703300a9b+5f531b]
-	chromedriver!GetHandleVerifier [0x7ff703325865+61a0e5]
-	chromedriver!GetHandleVerifier [0x7ff702d3dace+3234e]
-	chromedriver!GetHandleVerifier [0x7ff702d4661c+3ae9c]
-	chromedriver!GetHandleVerifier [0x7ff702d2ab74+1f3f4]
-	chromedriver!GetHandleVerifier [0x7ff702d2ad04+1f584]
-	chromedriver!GetHandleVerifier [0x7ff702d0d9d7+2257]
+	chromedriver!GetHandleVerifier [0x7ff64e750d25+155a5]
+	chromedriver!GetHandleVerifier [0x7ff64e750d80+15600]
+	chromedriver!(No symbol) [0x7ff64e2a594d]
+	chromedriver!(No symbol) [0x7ff64e308575]
+	chromedriver!(No symbol) [0x7ff64e306193]
+	chromedriver!(No symbol) [0x7ff64e3034e7]
+	chromedriver!(No symbol) [0x7ff64e3023a0]
+	chromedriver!(No symbol) [0x7ff64e2f4d98]
+	chromedriver!(No symbol) [0x7ff64e3291ca]
+	chromedriver!(No symbol) [0x7ff64e2f4616]
+	chromedriver!(No symbol) [0x7ff64e34e01b]
+	chromedriver!(No symbol) [0x7ff64e2f2e6c]
+	chromedriver!(No symbol) [0x7ff64e2f3d93]
+	chromedriver!GetHandleVerifier [0x7ff64ed36431+5facb1]
+	chromedriver!GetHandleVerifier [0x7ff64ed30a9b+5f531b]
+	chromedriver!GetHandleVerifier [0x7ff64ed55865+61a0e5]
+	chromedriver!GetHandleVerifier [0x7ff64e76dace+3234e]
+	chromedriver!GetHandleVerifier [0x7ff64e77661c+3ae9c]
+	chromedriver!GetHandleVerifier [0x7ff64e75ab74+1f3f4]
+	chromedriver!GetHandleVerifier [0x7ff64e75ad04+1f584]
+	chromedriver!GetHandleVerifier [0x7ff64e73d9d7+2257]
 	KERNEL32!BaseThreadInitThunk [0x7ffe997ce957+17]
 	ntdll!RtlUserThreadStart [0x7ffe9b5ead6c+2c]
 </status>
 </kw>
 <kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
-<arg>xpath=//button[contains(@class,'CalendarDay')]</arg>
+<arg>${DAY_DEPARTURE}</arg>
+<arg>10s</arg>
 <doc>Waits until the element ``locator`` is visible.</doc>
-<status status="NOT RUN" start="2026-07-24T20:00:40.623517" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-07-24T21:34:44.225549" elapsed="0.000000"/>
 </kw>
 <kw name="Click Element" owner="SeleniumLibrary">
-<arg>xpath=(//button[contains(@class,'CalendarDay') and not(@disabled)])[1]</arg>
+<arg>${DAY_DEPARTURE}</arg>
 <doc>Click the element identified by ``locator``.</doc>
-<status status="NOT RUN" start="2026-07-24T20:00:40.623517" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-07-24T21:34:44.225549" elapsed="0.000000"/>
 </kw>
-<status status="FAIL" start="2026-07-24T20:00:38.913557" elapsed="1.709960">ElementClickInterceptedException: Message: element click intercepted: Element &lt;input class="theme__inputElement___27dyY WhiteDropDown__inputInputElement___2wTPU theme__filled___1UI7Z" tabindex="-1" readonly="" role="input" value="Adults (18+)"&gt; is not clickable at point (734, 229). Other element would receive the click: &lt;li class=""&gt;...&lt;/li&gt;
+<status status="FAIL" start="2026-07-24T21:34:41.176308" elapsed="3.049241">ElementClickInterceptedException: Message: element click intercepted: Element &lt;input class="theme__inputElement___27dyY WhiteDropDown__inputInputElement___2wTPU theme__filled___1UI7Z" tabindex="-1" readonly="" role="input" value="Adults (18+)"&gt; is not clickable at point (734, 229). Other element would receive the click: &lt;li class=""&gt;...&lt;/li&gt;
   (Session info: chrome=150.0.7871.182); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementclickinterceptedexception
 Stacktrace:
-	chromedriver!GetHandleVerifier [0x7ff702d20d25+155a5]
-	chromedriver!GetHandleVerifier [0x7ff702d20d80+15600]
-	chromedriver!(No symbol) [0x7ff70287594d]
-	chromedriver!(No symbol) [0x7ff7028d8575]
-	chromedriver!(No symbol) [0x7ff7028d6193]
-	chromedriver!(No symbol) [0x7ff7028d34e7]
-	chromedriver!(No symbol) [0x7ff7028d23a0]
-	chromedriver!(No symbol) [0x7ff7028c4d98]
-	chromedriver!(No symbol) [0x7ff7028f91ca]
-	chromedriver!(No symbol) [0x7ff7028c4616]
-	chromedriver!(No symbol) [0x7ff70291e01b]
-	chromedriver!(No symbol) [0x7ff7028c2e6c]
-	chromedriver!(No symbol) [0x7ff7028c3d93]
-	chromedriver!GetHandleVerifier [0x7ff703306431+5facb1]
-	chromedriver!GetHandleVerifier [0x7ff703300a9b+5f531b]
-	chromedriver!GetHandleVerifier [0x7ff703325865+61a0e5]
-	chromedriver!GetHandleVerifier [0x7ff702d3dace+3234e]
-	chromedriver!GetHandleVerifier [0x7ff702d4661c+3ae9c]
-	chromedriver!GetHandleVerifier [0x7ff702d2ab74+1f3f4]
-	chromedriver!GetHandleVerifier [0x7ff702d2ad04+1f584]
-	chromedriver!GetHandleVerifier [0x7ff702d0d9d7+2257]
+	chromedriver!GetHandleVerifier [0x7ff64e750d25+155a5]
+	chromedriver!GetHandleVerifier [0x7ff64e750d80+15600]
+	chromedriver!(No symbol) [0x7ff64e2a594d]
+	chromedriver!(No symbol) [0x7ff64e308575]
+	chromedriver!(No symbol) [0x7ff64e306193]
+	chromedriver!(No symbol) [0x7ff64e3034e7]
+	chromedriver!(No symbol) [0x7ff64e3023a0]
+	chromedriver!(No symbol) [0x7ff64e2f4d98]
+	chromedriver!(No symbol) [0x7ff64e3291ca]
+	chromedriver!(No symbol) [0x7ff64e2f4616]
+	chromedriver!(No symbol) [0x7ff64e34e01b]
+	chromedriver!(No symbol) [0x7ff64e2f2e6c]
+	chromedriver!(No symbol) [0x7ff64e2f3d93]
+	chromedriver!GetHandleVerifier [0x7ff64ed36431+5facb1]
+	chromedriver!GetHandleVerifier [0x7ff64ed30a9b+5f531b]
+	chromedriver!GetHandleVerifier [0x7ff64ed55865+61a0e5]
+	chromedriver!GetHandleVerifier [0x7ff64e76dace+3234e]
+	chromedriver!GetHandleVerifier [0x7ff64e77661c+3ae9c]
+	chromedriver!GetHandleVerifier [0x7ff64e75ab74+1f3f4]
+	chromedriver!GetHandleVerifier [0x7ff64e75ad04+1f584]
+	chromedriver!GetHandleVerifier [0x7ff64e73d9d7+2257]
 	KERNEL32!BaseThreadInitThunk [0x7ffe997ce957+17]
 	ntdll!RtlUserThreadStart [0x7ffe9b5ead6c+2c]
 </status>
 </kw>
 <kw name="Seleccionar Fecha Regreso" owner="keywords">
-<status status="NOT RUN" start="2026-07-24T20:00:40.623517" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-07-24T21:34:44.238565" elapsed="0.000000"/>
 </kw>
 <kw name="Get Value" owner="SeleniumLibrary">
 <var>${salida}</var>
 <arg>${TXT_DEPARTURE}</arg>
 <doc>Returns the value attribute of the element identified by ``locator``.</doc>
-<status status="NOT RUN" start="2026-07-24T20:00:40.626399" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-07-24T21:34:44.243703" elapsed="0.000000"/>
 </kw>
 <kw name="Get Value" owner="SeleniumLibrary">
 <var>${regreso}</var>
 <arg>${TXT_RETURN}</arg>
 <doc>Returns the value attribute of the element identified by ``locator``.</doc>
-<status status="NOT RUN" start="2026-07-24T20:00:40.627882" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-07-24T21:34:44.247112" elapsed="0.000000"/>
 </kw>
 <kw name="Should Not Be Empty" owner="BuiltIn">
 <arg>${salida}</arg>
 <doc>Verifies that the given item is not empty.</doc>
-<status status="NOT RUN" start="2026-07-24T20:00:40.629995" elapsed="0.000000"/>
+<status status="NOT RUN" start="2026-07-24T21:34:44.267833" elapsed="0.000000"/>
 </kw>
 <kw name="Should Not Be Empty" owner="BuiltIn">
 <arg>${regreso}</arg>
 <doc>Verifies that the given item is not empty.</doc>
-<status status="NOT RUN" start="2026-07-24T20:00:40.629995" elapsed="0.000986"/>
+<status status="NOT RUN" start="2026-07-24T21:34:44.304210" elapsed="0.000000"/>
 </kw>
 <kw name="Capture Page Screenshot" owner="SeleniumLibrary" type="TEARDOWN">
-<msg time="2026-07-24T20:00:41.213728" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-76.png"&gt;&lt;img src="selenium-screenshot-76.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-07-24T21:34:46.703082" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-147.png"&gt;&lt;img src="selenium-screenshot-147.png" width="800px"&gt;&lt;/a&gt;</msg>
 <doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
-<status status="PASS" start="2026-07-24T20:00:40.633730" elapsed="0.579998"/>
+<status status="PASS" start="2026-07-24T21:34:44.347314" elapsed="2.355768"/>
 </kw>
-<status status="FAIL" start="2026-07-24T20:00:38.908003" elapsed="2.305725">ElementClickInterceptedException: Message: element click intercepted: Element &lt;input class="theme__inputElement___27dyY WhiteDropDown__inputInputElement___2wTPU theme__filled___1UI7Z" tabindex="-1" readonly="" role="input" value="Adults (18+)"&gt; is not clickable at point (734, 229). Other element would receive the click: &lt;li class=""&gt;...&lt;/li&gt;
+<status status="FAIL" start="2026-07-24T21:34:41.125928" elapsed="5.597889">ElementClickInterceptedException: Message: element click intercepted: Element &lt;input class="theme__inputElement___27dyY WhiteDropDown__inputInputElement___2wTPU theme__filled___1UI7Z" tabindex="-1" readonly="" role="input" value="Adults (18+)"&gt; is not clickable at point (734, 229). Other element would receive the click: &lt;li class=""&gt;...&lt;/li&gt;
   (Session info: chrome=150.0.7871.182); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementclickinterceptedexception
 Stacktrace:
-	chromedriver!GetHandleVerifier [0x7ff702d20d25+155a5]
-	chromedriver!GetHandleVerifier [0x7ff702d20d80+15600]
-	chromedriver!(No symbol) [0x7ff70287594d]
-	chromedriver!(No symbol) [0x7ff7028d8575]
-	chromedriver!(No symbol) [0x7ff7028d6193]
-	chromedriver!(No symbol) [0x7ff7028d34e7]
-	chromedriver!(No symbol) [0x7ff7028d23a0]
-	chromedriver!(No symbol) [0x7ff7028c4d98]
-	chromedriver!(No symbol) [0x7ff7028f91ca]
-	chromedriver!(No symbol) [0x7ff7028c4616]
-	chromedriver!(No symbol) [0x7ff70291e01b]
-	chromedriver!(No symbol) [0x7ff7028c2e6c]
-	chromedriver!(No symbol) [0x7ff7028c3d93]
-	chromedriver!GetHandleVerifier [0x7ff703306431+5facb1]
-	chromedriver!GetHandleVerifier [0x7ff703300a9b+5f531b]
-	chromedriver!GetHandleVerifier [0x7ff703325865+61a0e5]
-	chromedriver!GetHandleVerifier [0x7ff702d3dace+3234e]
-	chromedriver!GetHandleVerifier [0x7ff702d4661c+3ae9c]
-	chromedriver!GetHandleVerifier [0x7ff702d2ab74+1f3f4]
-	chromedriver!GetHandleVerifier [0x7ff702d2ad04+1f584]
-	chromedriver!GetHandleVerifier [0x7ff702d0d9d7+2257]
+	chromedriver!GetHandleVerifier [0x7ff64e750d25+155a5]
+	chromedriver!GetHandleVerifier [0x7ff64e750d80+15600]
+	chromedriver!(No symbol) [0x7ff64e2a594d]
+	chromedriver!(No symbol) [0x7ff64e308575]
+	chromedriver!(No symbol) [0x7ff64e306193]
+	chromedriver!(No symbol) [0x7ff64e3034e7]
+	chromedriver!(No symbol) [0x7ff64e3023a0]
+	chromedriver!(No symbol) [0x7ff64e2f4d98]
+	chromedriver!(No symbol) [0x7ff64e3291ca]
+	chromedriver!(No symbol) [0x7ff64e2f4616]
+	chromedriver!(No symbol) [0x7ff64e34e01b]
+	chromedriver!(No symbol) [0x7ff64e2f2e6c]
+	chromedriver!(No symbol) [0x7ff64e2f3d93]
+	chromedriver!GetHandleVerifier [0x7ff64ed36431+5facb1]
+	chromedriver!GetHandleVerifier [0x7ff64ed30a9b+5f531b]
+	chromedriver!GetHandleVerifier [0x7ff64ed55865+61a0e5]
+	chromedriver!GetHandleVerifier [0x7ff64e76dace+3234e]
+	chromedriver!GetHandleVerifier [0x7ff64e77661c+3ae9c]
+	chromedriver!GetHandleVerifier [0x7ff64e75ab74+1f3f4]
+	chromedriver!GetHandleVerifier [0x7ff64e75ad04+1f584]
+	chromedriver!GetHandleVerifier [0x7ff64e73d9d7+2257]
 	KERNEL32!BaseThreadInitThunk [0x7ffe997ce957+17]
 	ntdll!RtlUserThreadStart [0x7ffe9b5ead6c+2c]
 </status>
 </test>
 <test id="s1-t8" name="TC008 Validar rango incorrecto" line="93">
 <kw name="Click Element" owner="SeleniumLibrary">
-<msg time="2026-07-24T20:00:41.221023" level="INFO">Clicking element 'xpath=(//input[@role='input'])[4]'.</msg>
+<msg time="2026-07-24T21:34:46.855585" level="INFO">Clicking element 'xpath=(//input[@role='input'])[4]'.</msg>
 <arg>${TXT_RETURN}</arg>
 <doc>Click the element identified by ``locator``.</doc>
-<status status="PASS" start="2026-07-24T20:00:41.220135" elapsed="0.276693"/>
+<status status="PASS" start="2026-07-24T21:34:46.847544" elapsed="0.425302"/>
 </kw>
 <kw name="Capture Page Screenshot" owner="SeleniumLibrary">
-<msg time="2026-07-24T20:00:42.097084" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-77.png"&gt;&lt;img src="selenium-screenshot-77.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-07-24T21:34:49.199310" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-148.png"&gt;&lt;img src="selenium-screenshot-148.png" width="800px"&gt;&lt;/a&gt;</msg>
 <doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
-<status status="PASS" start="2026-07-24T20:00:41.496828" elapsed="0.600821"/>
+<status status="PASS" start="2026-07-24T21:34:47.289311" elapsed="1.909999"/>
 </kw>
 <kw name="Page Should Contain Element" owner="SeleniumLibrary">
-<msg time="2026-07-24T20:00:42.105296" level="INFO">Current page contains element 'xpath=(//input[@role='input'])[4]'.</msg>
+<msg time="2026-07-24T21:34:49.310069" level="INFO">Current page contains element 'xpath=(//input[@role='input'])[4]'.</msg>
 <arg>${TXT_RETURN}</arg>
 <doc>Verifies that element ``locator`` is found on the current page.</doc>
-<status status="PASS" start="2026-07-24T20:00:42.097649" elapsed="0.007647"/>
+<status status="PASS" start="2026-07-24T21:34:49.199310" elapsed="0.110759"/>
 </kw>
 <kw name="Capture Page Screenshot" owner="SeleniumLibrary" type="TEARDOWN">
-<msg time="2026-07-24T20:00:42.828166" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-78.png"&gt;&lt;img src="selenium-screenshot-78.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-07-24T21:34:50.770630" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-149.png"&gt;&lt;img src="selenium-screenshot-149.png" width="800px"&gt;&lt;/a&gt;</msg>
 <doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
-<status status="PASS" start="2026-07-24T20:00:42.106570" elapsed="0.721596"/>
+<status status="PASS" start="2026-07-24T21:34:49.320623" elapsed="1.460621"/>
 </kw>
-<status status="PASS" start="2026-07-24T20:00:41.219013" elapsed="1.614510"/>
+<status status="PASS" start="2026-07-24T21:34:46.814732" elapsed="3.991917"/>
 </test>
 <test id="s1-t9" name="TC009 Cambiar cantidad de adultos" line="101">
-<status status="FAIL" start="2026-07-24T20:00:42.833523" elapsed="0.000000">Test cannot be empty.</status>
+<kw name="Seleccionar Cantidad Adultos" owner="keywords">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-07-24T21:34:50.992781" level="INFO">Clicking element 'xpath=//*[@id="app"]/div/section[1]/div[3]/div/div[3]/div/input'.</msg>
+<arg>${TXT_ADULTS}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-07-24T21:34:50.982800" elapsed="0.350057"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>xpath=//li[normalize-space()='${cantidad}']</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-07-24T21:34:51.332857" elapsed="0.097761"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-07-24T21:34:51.438900" level="INFO">Clicking element 'xpath=//li[normalize-space()='2']'.</msg>
+<arg>xpath=//li[normalize-space()='${cantidad}']</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-07-24T21:34:51.436872" elapsed="0.624223"/>
+</kw>
+<kw name="Press Keys" owner="SeleniumLibrary">
+<msg time="2026-07-24T21:34:52.061095" level="INFO">Sending key(s) ('ESC',) to page.</msg>
+<msg time="2026-07-24T21:34:52.061095" level="INFO">Pressing special key ESCAPE to browser.</msg>
+<msg time="2026-07-24T21:34:52.061095" level="INFO">Releasing special key ESCAPE.</msg>
+<arg>NONE</arg>
+<arg>ESC</arg>
+<doc>Simulates the user pressing key(s) to an element or on the active browser.</doc>
+<status status="PASS" start="2026-07-24T21:34:52.061095" elapsed="0.170689"/>
+</kw>
+<arg>2</arg>
+<status status="PASS" start="2026-07-24T21:34:50.962483" elapsed="1.269301"/>
+</kw>
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-07-24T21:34:52.624356" level="INFO">${adultos} = 2</msg>
+<var>${adultos}</var>
+<arg>${TXT_ADULTS}</arg>
+<arg>value</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-07-24T21:34:52.252489" elapsed="0.375988"/>
+</kw>
+<kw name="Should Contain" owner="BuiltIn">
+<arg>${adultos}</arg>
+<arg>2</arg>
+<doc>Fails if ``container`` does not contain ``item`` one or more times.</doc>
+<status status="PASS" start="2026-07-24T21:34:52.641853" elapsed="0.010817"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary" type="TEARDOWN">
+<msg time="2026-07-24T21:34:54.309082" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-150.png"&gt;&lt;img src="selenium-screenshot-150.png" width="800px"&gt;&lt;/a&gt;</msg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-07-24T21:34:52.666350" elapsed="1.642732"/>
+</kw>
+<status status="PASS" start="2026-07-24T21:34:50.916311" elapsed="3.414107"/>
+</test>
+<test id="s1-t10" name="TC010 Seleccionar tres adultos" line="109">
+<kw name="Seleccionar Cantidad Adultos" owner="keywords">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-07-24T21:34:54.527504" level="INFO">Clicking element 'xpath=//*[@id="app"]/div/section[1]/div[3]/div/div[3]/div/input'.</msg>
+<arg>${TXT_ADULTS}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-07-24T21:34:54.527504" elapsed="0.744256"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>xpath=//li[normalize-space()='${cantidad}']</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-07-24T21:34:55.271760" elapsed="0.133145"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-07-24T21:34:55.408185" level="INFO">Clicking element 'xpath=//li[normalize-space()='3']'.</msg>
+<arg>xpath=//li[normalize-space()='${cantidad}']</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-07-24T21:34:55.404905" elapsed="1.178001"/>
+</kw>
+<kw name="Press Keys" owner="SeleniumLibrary">
+<msg time="2026-07-24T21:34:56.586126" level="INFO">Sending key(s) ('ESC',) to page.</msg>
+<msg time="2026-07-24T21:34:56.586126" level="INFO">Pressing special key ESCAPE to browser.</msg>
+<msg time="2026-07-24T21:34:56.586126" level="INFO">Releasing special key ESCAPE.</msg>
+<arg>NONE</arg>
+<arg>ESC</arg>
+<doc>Simulates the user pressing key(s) to an element or on the active browser.</doc>
+<status status="PASS" start="2026-07-24T21:34:56.584696" elapsed="0.063283"/>
+</kw>
+<arg>3</arg>
+<status status="PASS" start="2026-07-24T21:34:54.513013" elapsed="2.134966"/>
+</kw>
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-07-24T21:34:56.881308" level="INFO">${adultos} = 3</msg>
+<var>${adultos}</var>
+<arg>${TXT_ADULTS}</arg>
+<arg>value</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-07-24T21:34:56.661091" elapsed="0.220217"/>
+</kw>
+<kw name="Should Be Equal" owner="BuiltIn">
+<arg>${adultos}</arg>
+<arg>3</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" start="2026-07-24T21:34:56.886504" elapsed="0.000000"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary" type="TEARDOWN">
+<msg time="2026-07-24T21:34:58.093929" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-151.png"&gt;&lt;img src="selenium-screenshot-151.png" width="800px"&gt;&lt;/a&gt;</msg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-07-24T21:34:56.894989" elapsed="1.198940"/>
+</kw>
+<status status="PASS" start="2026-07-24T21:34:54.470302" elapsed="3.628483"/>
+</test>
+<test id="s1-t11" name="TC011 Buscar viajes" line="117">
+<kw name="Seleccionar Fecha Salida" owner="keywords">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-07-24T21:34:58.147601" level="INFO">Clicking element 'xpath=(//input[@role='input'])[3]'.</msg>
+<arg>${TXT_DEPARTURE}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-07-24T21:34:58.135770" elapsed="0.450322"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<msg time="2026-07-24T21:35:09.594077" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-152.png"&gt;&lt;img src="selenium-screenshot-152.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-07-24T21:35:09.594077" level="FAIL">Element 'xpath=//span[normalize-space()='25']' not visible after 10 seconds.</msg>
+<arg>${DAY_DEPARTURE}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="FAIL" start="2026-07-24T21:34:58.588118" elapsed="11.009908">Element 'xpath=//span[normalize-space()='25']' not visible after 10 seconds.</status>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<arg>${DAY_DEPARTURE}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-07-24T21:35:09.598026" elapsed="0.000000"/>
+</kw>
+<status status="FAIL" start="2026-07-24T21:34:58.105218" elapsed="11.492808">Element 'xpath=//span[normalize-space()='25']' not visible after 10 seconds.</status>
+</kw>
+<kw name="Seleccionar Fecha Regreso" owner="keywords">
+<status status="NOT RUN" start="2026-07-24T21:35:09.598026" elapsed="0.000000"/>
+</kw>
+<kw name="Seleccionar Cantidad Adultos" owner="keywords">
+<arg>2</arg>
+<status status="NOT RUN" start="2026-07-24T21:35:09.598026" elapsed="0.000000"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<arg>${BTN_SEARCH}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-07-24T21:35:09.637501" elapsed="0.005821"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${LBL_DESTINO}</arg>
+<arg>15s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="NOT RUN" start="2026-07-24T21:35:09.667636" elapsed="0.000000"/>
+</kw>
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<arg>${LBL_DESTINO}</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="NOT RUN" start="2026-07-24T21:35:09.679207" elapsed="0.000000"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary" type="TEARDOWN">
+<msg time="2026-07-24T21:35:10.931757" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-153.png"&gt;&lt;img src="selenium-screenshot-153.png" width="800px"&gt;&lt;/a&gt;</msg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-07-24T21:35:09.702370" elapsed="1.229387"/>
+</kw>
+<status status="FAIL" start="2026-07-24T21:34:58.105218" elapsed="12.840008">Element 'xpath=//span[normalize-space()='25']' not visible after 10 seconds.</status>
 </test>
 <kw name="Cerrar Aplicacion" owner="keywords" type="TEARDOWN">
 <kw name="Capture Page Screenshot" owner="SeleniumLibrary">
-<msg time="2026-07-24T20:00:43.566286" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-79.png"&gt;&lt;img src="selenium-screenshot-79.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-07-24T21:35:12.137798" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-154.png"&gt;&lt;img src="selenium-screenshot-154.png" width="800px"&gt;&lt;/a&gt;</msg>
 <doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
-<status status="PASS" start="2026-07-24T20:00:42.833523" elapsed="0.732763"/>
+<status status="PASS" start="2026-07-24T21:35:11.100710" elapsed="1.041951"/>
 </kw>
 <kw name="Close Browser" owner="SeleniumLibrary">
 <doc>Closes the current browser.</doc>
-<status status="PASS" start="2026-07-24T20:00:43.569922" elapsed="2.360057"/>
+<status status="PASS" start="2026-07-24T21:35:12.142661" elapsed="7.667129"/>
 </kw>
-<status status="PASS" start="2026-07-24T20:00:42.833523" elapsed="3.096934"/>
+<status status="PASS" start="2026-07-24T21:35:11.085814" elapsed="8.723976"/>
 </kw>
-<status status="FAIL" start="2026-07-24T20:00:20.953432" elapsed="24.977025"/>
+<status status="FAIL" start="2026-07-24T21:33:56.642023" elapsed="83.167767"/>
 </suite>
 <statistics>
 <total>
-<stat pass="6" fail="3" skip="0">All Tests</stat>
+<stat pass="8" fail="3" skip="0">All Tests</stat>
 </total>
 <tag>
 </tag>
 <suite>
-<stat name="Tienda" id="s1" pass="6" fail="3" skip="0">Tienda</stat>
+<stat name="Tienda" id="s1" pass="8" fail="3" skip="0">Tienda</stat>
 </suite>
 </statistics>
 <errors>
